@@ -94,16 +94,6 @@ AWS cloud cost monitoring dashboard that tracks infrastructure spend, visualizes
 
 ---
 
-## 📜 Certifications
-
-- 🏅 Product Design and Manufacturing – **NPTEL**
-- 🏅 Fluids Dynamics Virtual Internship – **ANSYS AICTE EduSkills**
-- 🏅 Autonomous Cleaning Drone Challenge (ACDC) – **PALS IIT Madras**
-- 🏅 Introduction to Control Systems – **e-Yantra IIT Bombay**
-- 🏅 Robotics, Automation and Manufacturing – **RAM 2026**
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
